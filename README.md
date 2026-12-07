@@ -51,7 +51,7 @@ https://github.com/wusuyee-beep/miniature-scene-skill/tree/main/skills/miniature
 
 拼图均为现有项目的实际浏览器截图裁切与排版，没有用生成图片代替模型渲染。展示的是经参考图建模和多轮调整后的效果，**不是安装后直接获得的三套模型预设，也不保证一次生成即可达到相同精度**。
 
-| 中戏 · 雪落中戏 | 执信 · 执我所信 | 清华 · 雪落清华 |
+| 中戏 · 雪落中戏 | 执信 · 执我所信 | 清华 · 水木清华 |
 |---|---|---|
 | ![中戏夜景](docs/images/cad-night.jpg) | ![执信夜景](docs/images/zhixin-night.jpg) | ![清华夜景](docs/images/tsinghua-night.jpg) |
 | 深蓝石材、校门与校园中轴 | 红砖绿瓦、门楼与建筑细节 | 二校门、柱式与雪景 |
@@ -98,4 +98,3 @@ scripts/package.py        生成可导入的 Skill ZIP
 
 通用技能、脚本和模板代码采用 [MIT](LICENSE)。开源字体、配套底图与依赖见 [第三方许可](THIRD_PARTY_NOTICES.md)。三校效果截图和配套底图不属于通用代码的 MIT 素材授权；底图用于本 Skill 的场景适配，原有权利归相应权利人。建筑题字、名称和标识不主张为作者原创，不表示与相关学校存在官方合作。
 
-本仓库借鉴 [Khazix Skills](https://github.com/KKKKhazix/khazix-skills) 的「GitHub 分享技能 + Agent 安装 + 示例展示」方式；场景流程、模板与作品为本项目独立整理，不复制其写作 Skill。
