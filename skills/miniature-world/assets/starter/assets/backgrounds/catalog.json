@@ -1,0 +1,126 @@
+[
+  {
+    "id": "paper-ivory",
+    "name": "象牙纸纹",
+    "file": "paper-ivory.png",
+    "suggestedTimes": [
+      "day",
+      "dusk"
+    ]
+  },
+  {
+    "id": "paper-ginkgo",
+    "name": "银杏压纹",
+    "file": "paper-ginkgo.png",
+    "suggestedTimes": [
+      "day"
+    ]
+  },
+  {
+    "id": "aqua-grain",
+    "name": "青水颗粒",
+    "file": "aqua-grain.png",
+    "suggestedTimes": [
+      "day",
+      "dusk"
+    ]
+  },
+  {
+    "id": "aqua-soft",
+    "name": "浅青柔雾",
+    "file": "aqua-soft.png",
+    "suggestedTimes": [
+      "day"
+    ]
+  },
+  {
+    "id": "aqua-glow",
+    "name": "青黄浮光",
+    "file": "aqua-glow.png",
+    "suggestedTimes": [
+      "day",
+      "dusk"
+    ]
+  },
+  {
+    "id": "blue-paper",
+    "name": "蓝色纸纹",
+    "file": "blue-paper.png",
+    "suggestedTimes": [
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "sunset-haze",
+    "name": "暖冷暮雾",
+    "file": "sunset-haze.png",
+    "suggestedTimes": [
+      "dusk",
+      "night"
+    ]
+  },
+  {
+    "id": "rose-cloud",
+    "name": "淡粉云雾",
+    "file": "rose-cloud.png",
+    "suggestedTimes": [
+      "day",
+      "dusk"
+    ]
+  },
+  {
+    "id": "ice-white",
+    "name": "冰白柔底",
+    "file": "ice-white.png",
+    "suggestedTimes": [
+      "day"
+    ]
+  },
+  {
+    "id": "grey-mist",
+    "name": "灰白柔雾",
+    "file": "grey-mist.png",
+    "suggestedTimes": [
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "silver-flow",
+    "name": "银白流线",
+    "file": "silver-flow.png",
+    "suggestedTimes": [
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "pearl-arc",
+    "name": "珍珠柔弧",
+    "file": "pearl-arc.png",
+    "suggestedTimes": [
+      "day",
+      "dusk"
+    ]
+  },
+  {
+    "id": "snow-glimmer",
+    "name": "雪白微光",
+    "file": "snow-glimmer.png",
+    "suggestedTimes": [
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "blue-mist",
+    "name": "蓝灰雾面",
+    "file": "blue-mist.png",
+    "suggestedTimes": [
+      "day",
+      "dusk",
+      "night"
+    ]
+  }
+]

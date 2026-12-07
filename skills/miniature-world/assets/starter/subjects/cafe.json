@@ -1,0 +1,73 @@
+{
+  "copy": {
+    "credit": "A SUYEE WORK",
+    "location": "THE CORNER EDIT · A LITTLE PLACE TO STAY",
+    "title": "Slow Mornings",
+    "subtitle": "at the Corner",
+    "chinese": "街角慢时光",
+    "captionEn": "A small place, a little warmth.",
+    "captionCn": "在街角，留一会儿。"
+  },
+  "subject": {
+    "preset": "cafe",
+    "base": [
+      17,
+      15
+    ],
+    "scale": 1,
+    "palette": {
+      "stone": "#3e5860",
+      "wall": "#d1c5b1",
+      "trim": "#eee6d7",
+      "ground": "#59636b",
+      "wood": "#93816d"
+    }
+  },
+  "decor": {
+    "trees": {
+      "visible": false
+    },
+    "weather": {
+      "enabled": false
+    }
+  },
+  "camera": {
+    "overview": [
+      18,
+      14,
+      27
+    ],
+    "front": [
+      0,
+      7,
+      28
+    ],
+    "bird": [
+      18,
+      24,
+      20
+    ],
+    "target": [
+      0,
+      3.1,
+      0
+    ],
+    "fov": 37
+  },
+  "background": {
+    "source": "library",
+    "images": {
+      "day": "paper-ivory",
+      "dusk": "sunset-haze",
+      "night": "blue-mist"
+    },
+    "fit": "cover",
+    "position": "center",
+    "brightness": {
+      "day": 1,
+      "dusk": 0.58,
+      "night": 0.25
+    },
+    "saturation": 0.7
+  }
+}

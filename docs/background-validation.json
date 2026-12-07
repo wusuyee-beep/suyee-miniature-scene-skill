@@ -1,0 +1,16 @@
+[
+  {
+    "source": "procedural",
+    "offline": true,
+    "errors": [],
+    "layers": 0,
+    "tone": "#fafafa"
+  },
+  {
+    "source": "custom",
+    "offline": true,
+    "errors": [],
+    "layers": 3,
+    "tone": "#fafafa"
+  }
+]

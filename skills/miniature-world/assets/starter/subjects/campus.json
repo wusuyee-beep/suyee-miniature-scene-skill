@@ -1,0 +1,73 @@
+{
+  "copy": {
+    "credit": "A SUYEE WORK",
+    "location": "A LITTLE CAMPUS · AN ARCHITECTURAL STUDY",
+    "title": "Quiet Days",
+    "subtitle": "at the Academy",
+    "chinese": "校园一隅",
+    "captionEn": "Seek truth. Create. Pursue beauty.",
+    "captionCn": "求真，创造，至美"
+  },
+  "subject": {
+    "preset": "campus",
+    "base": [
+      23,
+      19
+    ],
+    "scale": 1,
+    "palette": {
+      "stone": "#223f50",
+      "wall": "#c5c9c7",
+      "trim": "#dedbd2",
+      "ground": "#465661",
+      "wood": "#a49b83"
+    }
+  },
+  "decor": {
+    "trees": {
+      "visible": false
+    },
+    "weather": {
+      "enabled": false
+    }
+  },
+  "camera": {
+    "overview": [
+      15,
+      15,
+      30
+    ],
+    "front": [
+      0,
+      8,
+      33
+    ],
+    "bird": [
+      19,
+      27,
+      22
+    ],
+    "target": [
+      0,
+      3.6,
+      -1
+    ],
+    "fov": 37
+  },
+  "background": {
+    "source": "library",
+    "images": {
+      "day": "paper-ivory",
+      "dusk": "sunset-haze",
+      "night": "blue-mist"
+    },
+    "fit": "cover",
+    "position": "center",
+    "brightness": {
+      "day": 1,
+      "dusk": 0.58,
+      "night": 0.25
+    },
+    "saturation": 0.7
+  }
+}

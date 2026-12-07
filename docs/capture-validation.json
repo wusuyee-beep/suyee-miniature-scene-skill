@@ -1,0 +1,17 @@
+[
+  {
+    "subject": "cad",
+    "errors": [],
+    "capture": "Live browser render; crop only; no AI image generation"
+  },
+  {
+    "subject": "zhixin",
+    "errors": [],
+    "capture": "Live browser render; crop only; no AI image generation"
+  },
+  {
+    "subject": "tsinghua",
+    "errors": [],
+    "capture": "Live browser render; crop only; no AI image generation"
+  }
+]

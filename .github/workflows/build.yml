@@ -1,0 +1,20 @@
+name: Validate starter
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: skills/miniature-world/assets/starter
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run build
+      - run: cp subjects/cafe.json scene.config.json && npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cafe-offline-html
+          path: skills/miniature-world/assets/starter/dist/index.html
