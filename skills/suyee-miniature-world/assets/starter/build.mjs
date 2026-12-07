@@ -27,5 +27,10 @@ const notices=await Promise.all(['licenses/project-LICENSE.txt','licenses/three-
 if(Object.keys(backgrounds).length)notices.push(await readFile(new URL('assets/backgrounds/NOTICE.md',root),'utf8'));
 html=html.replace('</head>',()=>'<!-- Bundled code and font licenses\n'+notices.join('\n\n')+'\n--></head>');
 html=html.replace('<script>',()=>'<script type="application/json" id="background-library">'+JSON.stringify(backgrounds).replaceAll('<','\\u003c')+'</script><script>');
+if(config.sharing?.enabled!==false){
+ const share=await readFile(new URL('assets/suyee-share.js',root),'utf8'),embed=await readFile(new URL('assets/suyee-embed.js',root),'utf8');
+ const sharing={title:config.copy.chinese,description:config.copy.captionCn,location:config.copy.location,author:config.sharing?.author??'匿名创作者',...config.sharing};
+ html=html.replace('</body>',()=>'<script>'+embed+'</script><script>window.SUYEE_SHARE_CONFIG='+JSON.stringify(sharing).replaceAll('<','\\u003c')+';</script><script>'+share+'</script></body>');
+}
 await mkdir(new URL('dist/',root),{recursive:true});await writeFile(new URL('dist/index.html',root),html);
 console.log('Built dist/index.html — self-contained JavaScript, CSS and open font.');

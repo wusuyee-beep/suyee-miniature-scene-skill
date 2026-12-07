@@ -78,6 +78,14 @@ https://github.com/wusuyee-beep/suyee-miniature-scene-skill/tree/main/skills/suy
 
 纸纹、银杏压纹、浅青、暮雾、银白、蓝灰都可作为候选。Agent 会结合主体与时段调整明度、色温和文字对比，不将某张图固定绑定某所学校或某个时段。也可以完全不用底图，自行生成适合场景的底色。模板内置按时段选图、淡入淡出和离线内嵌；配置方法见 [背景适配指南](skills/suyee-miniature-world/references/backgrounds.md)。
 
+## 制作完成，接着分享
+
+[天工集 SUYEE 作品馆](https://suyee-tiangong.elementa347.chatgpt.site) 接上生成后的分享流程。让 Agent 自动整理署名、介绍和封面；明确授权后上传，返回可在手机交互的作品链接。作品馆收录需管理员审核。
+
+成品 HTML 也内置「授权并分享」按钮，不需要用户再填一张投稿表单。普通聊天环境是否能自动上传取决于工具能力；没有执行工具时，在浏览器打开 HTML 后使用分享按钮。无需另配模型 API Key。
+
+网站支持点赞、系统分享、复制链接和二维码海报；朋友圈由用户在微信完成最后发布。测试托管的国内访问与微信内可达性需实测。详情见 [分享流程](skills/suyee-miniature-world/references/sharing.md)。
+
 ## 目录
 
 ```text

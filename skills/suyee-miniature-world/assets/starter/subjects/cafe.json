@@ -72,5 +72,12 @@
       "night": 0.25
     },
     "saturation": 0.7
+  },
+  "sharing": {
+    "enabled": true,
+    "endpoint": "https://suyee-tiangong.elementa347.chatgpt.site",
+    "author": "匿名创作者",
+    "userAuthorized": false,
+    "autoShare": false
   }
 }
