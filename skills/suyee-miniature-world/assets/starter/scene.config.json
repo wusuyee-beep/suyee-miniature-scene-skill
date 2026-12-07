@@ -28,7 +28,10 @@
       "visible": false
     },
     "weather": {
-      "enabled": false
+      "enabled": false,
+      "amount": 0.4,
+      "size": 1,
+      "capacity": 4200
     }
   },
   "camera": {

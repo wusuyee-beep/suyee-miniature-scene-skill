@@ -1,0 +1,90 @@
+[
+  {
+    "preset": "campus",
+    "startup": {
+      "enabled": false,
+      "count": 0,
+      "hidden": true
+    },
+    "zero": true,
+    "minimumSize": true,
+    "mouseDrag": true,
+    "maximum": true,
+    "independent": true,
+    "keyboard": true,
+    "pooledResources": {
+      "stable": true,
+      "same": true
+    },
+    "reducedMotion": true,
+    "animation": true,
+    "retainedAcrossModes": true,
+    "layouts": [
+      {
+        "width": 1440,
+        "overlap": false,
+        "overflow": false,
+        "bottom": true
+      },
+      {
+        "width": 1366,
+        "overlap": false,
+        "overflow": false,
+        "bottom": true
+      },
+      {
+        "width": 390,
+        "overlap": false,
+        "overflow": false,
+        "bottom": true
+      }
+    ],
+    "disposed": true,
+    "errors": [],
+    "remote": []
+  },
+  {
+    "preset": "cafe",
+    "startup": {
+      "enabled": true,
+      "count": 1680,
+      "hidden": false
+    },
+    "zero": true,
+    "minimumSize": true,
+    "mouseDrag": true,
+    "maximum": true,
+    "independent": true,
+    "keyboard": true,
+    "pooledResources": {
+      "stable": true,
+      "same": true
+    },
+    "reducedMotion": true,
+    "animation": true,
+    "retainedAcrossModes": true,
+    "layouts": [
+      {
+        "width": 1440,
+        "overlap": false,
+        "overflow": false,
+        "bottom": true
+      },
+      {
+        "width": 1366,
+        "overlap": false,
+        "overflow": false,
+        "bottom": true
+      },
+      {
+        "width": 390,
+        "overlap": false,
+        "overflow": false,
+        "bottom": true
+      }
+    ],
+    "disposed": true,
+    "errors": [],
+    "remote": []
+  }
+]

@@ -6,7 +6,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'artifacts'
-VERSION = '0.1.4'
+VERSION = '0.1.5'
 EXCLUDE = {'node_modules', 'dist', '_checks', 'artifacts', '.git', '__pycache__'}
 
 def files(source):

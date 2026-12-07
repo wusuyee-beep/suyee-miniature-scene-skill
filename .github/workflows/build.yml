@@ -18,3 +18,12 @@ jobs:
         with:
           name: cafe-offline-html
           path: skills/suyee-miniature-world/assets/starter/dist/index.html
+
+      - name: Build cafe with working snowfall controls
+        run: |
+          node --input-type=module -e "import fs from 'node:fs'; const p='scene.config.json'; const c=JSON.parse(fs.readFileSync(p,'utf8')); c.decor.weather.enabled=true; fs.writeFileSync(p,JSON.stringify(c));"
+          npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snow-cafe-offline-html
+          path: skills/suyee-miniature-world/assets/starter/dist/index.html

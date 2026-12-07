@@ -28,3 +28,6 @@ body[data-time=dusk]{--copy-mist:82,77,87;--copy-mist-alpha:.25}
 .weather-control input[type=range]::-moz-range-thumb{width:8px;height:8px;border:0;border-radius:50%;background:currentColor}
 .weather-control input[type=range]:focus-visible{outline:1px solid var(--muted);outline-offset:2px}
 @media(max-height:850px),(max-width:800px){.weather-controls{padding:6px 0;gap:3px}}
+
+@media(min-width:801px) and (max-height:900px){.sidebar{top:26px;height:calc(100dvh - 48px)}.credit{margin-bottom:12px}.location{margin-bottom:16px}.title{font-size:72px}.chinese{margin-top:14px}.rule{margin:16px 0}.caption-en{font-size:15px;margin:10px 0}.caption-cn{font-size:12px;margin:10px 0}.views,.times{padding:8px 0}.weather-controls{padding:5px 0;gap:2px}.footer{padding-top:6px}}
+@media(min-width:801px) and (max-height:780px){.title{font-size:61px}.credit{margin-bottom:8px}.location{margin-bottom:8px}.chinese{font-size:20px;margin-top:10px}.rule{margin:10px 0}.caption-en{font-size:14px;line-height:1.6}.caption-cn{font-size:11px;line-height:1.7}.views,.times{padding:5px 0}}

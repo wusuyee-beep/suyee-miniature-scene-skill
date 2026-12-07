@@ -36,6 +36,18 @@ npm run build
 | 时段灯光、旋转缩放 | `src/main.js` |
 | 字体、页面排版、背景 | `src/style.css` |
 
+## 直接开启下雪
+
+模板已接好 `src/snow.js` 与两个细滑杆。把 `scene.config.json` 的 `decor.weather` 改为：
+
+```json
+{"enabled": true, "amount": 0.4, "size": 1, "capacity": 4200}
+```
+
+重新运行 `npm run build`，打开 `dist/index.html` 即可看到下雪、雪量和大小控件。雪量归零可关闭雪花，日夜切换保留设置；默认模板关闭天气。模块 API、体积适配和卸载方式见 [天气控件](../skills/suyee-miniature-world/references/weather-controls.md)。
+
+可选浏览器复核脚本为 `scripts/verify-snow.mjs`，使用与 `scripts/verify.mjs` 相同的 `_checks/campus`、`_checks/cafe` 构建目录及 Playwright 环境变量。运行前将校园测试配置天气关闭、咖啡馆测试配置天气开启，capacity 均为 4200，重新构建两个目录；脚本会同时检查默认关闭及配置开启两种入口。
+
 ## 版本与边界
 
 v0.1.0 分享版：两个简化可替换主体、三时段灯光、页面交互、离线打包。不包含四季、树木生成器或三校完整模型。截图反映具体作品，不代表对任意输入的质量承诺。
