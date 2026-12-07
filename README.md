@@ -1,4 +1,4 @@
-# 微缩场景制作 Skill
+# suyee的微缩场景skill
 
 **给 AI 一张参考图，把喜欢的建筑做成可以旋转、缩放、切换日夜的三维微缩场景。**
 
@@ -36,7 +36,7 @@ https://github.com/wusuyee-beep/miniature-scene-skill/tree/main/skills/miniature
 安装完成后，附上参考图，对 Agent 说：
 
 ```text
-使用微缩场景制作 Skill（miniature-world），按这些参考图制作这栋建筑。
+使用suyee的微缩场景skill（miniature-world），按这些参考图制作这栋建筑。
 保留建筑的比例、入口方向和主要细节，做成有厚度底座的三维微缩场景。
 加入白天、黄昏、夜晚切换，以及旋转、缩放和复位。
 配上适合这个主体的中英文标题、花体英文和柔雾颗粒背景。

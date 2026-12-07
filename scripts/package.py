@@ -6,7 +6,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'artifacts'
-VERSION = '0.1.1'
+VERSION = '0.1.2'
 EXCLUDE = {'node_modules', 'dist', '_checks', 'artifacts', '.git', '__pycache__'}
 
 def files(source):
@@ -27,6 +27,6 @@ write_archive(OUT / f'miniature-world-skill-v{VERSION}.zip',
 write_archive(OUT / f'miniature-scene-skill-v{VERSION}.zip',
               ((f, Path('miniature-scene-skill') / r) for f, r in files(ROOT)))
 manifest = {f.name: {'bytes': f.stat().st_size, 'sha256': hashlib.sha256(f.read_bytes()).hexdigest()}
-            for f in sorted(OUT.glob('*.zip'))}
+            for f in sorted(OUT.glob(f'*-v{VERSION}.zip'))}
 (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
 print(json.dumps(manifest, indent=2))

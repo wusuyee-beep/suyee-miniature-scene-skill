@@ -2,7 +2,7 @@
 
 ## 安装完整技能目录
 
-GitHub 安装地址指向 `skills/miniature-world`，显示名称是「微缩场景制作 Skill」。安装包第一层为 `miniature-world/`，包含 `SKILL.md`、`references/`、`scripts/`、`assets/`、`agents/` 和许可证。只粘贴入口文字无法代替配套模板。
+GitHub 安装地址指向 `skills/miniature-world`，显示名称是「suyee的微缩场景skill」。安装包第一层为 `miniature-world/`，包含 `SKILL.md`、`references/`、`scripts/`、`assets/`、`agents/` 和许可证。只粘贴入口文字无法代替配套模板。
 
 Codex 和 Claude Code 可让 Agent 读取仓库链接并安装。若手动操作，分别使用项目 `.agents/skills/miniature-world/` 和 `.claude/skills/miniature-world/`；安装后重新加载会话。Claude Chat 或 WorkBuddy 使用技能 ZIP 导入入口，不假设它们能访问本机 CLI 的技能目录。功能入口和账号可用性以当前产品为准。
 
