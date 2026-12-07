@@ -7,4 +7,4 @@
 
 已通过 Skill 结构校验、更新样式的模板构建、链接检查与公开文件隐私扫描。柔雾样式此前已在执信作品实测，雪控件为实现规范与样式，未声称模板已经具备下雪功能。
 
-下载 miniature-world-skill-v0.1.1.zip 导入技能，或按 README 从 GitHub 安装整个技能目录。miniature-scene-skill-v0.1.1.zip 为公开源码包。
+历史版本记录；最新安装路径与下载包请以 [首页](../README.md) 为准。

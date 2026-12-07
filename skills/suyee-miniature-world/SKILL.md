@@ -1,5 +1,5 @@
 ---
-name: miniature-world
+name: suyee-miniature-world
 description: 将参考图或文字主体制作成可交互的 Three.js 微缩场景网页，包含参考比例重建、编辑式排版、三时段灯光和离线导出。适用于校园、街角店铺、地标等主体替换及已有微缩页面精修。
 ---
 
@@ -25,7 +25,7 @@ description: 将参考图或文字主体制作成可交互的 Three.js 微缩场
 ## 最短启动方式
 
 ```text
-使用 miniature-world。参考这些图片，把主体换成我的书店。
+使用 suyee-miniature-world。参考这些图片，把主体换成我的书店。
 保留微缩底座、三时段灯光和花体英文标题；树木隐藏，不需要四季。
 先按图确认主体比例和入口方向，再实现并交付可离线打开的 HTML。
 ```

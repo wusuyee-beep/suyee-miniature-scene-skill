@@ -16,15 +16,15 @@ A SUYEE WORK · 适用于具备文件与代码执行能力的 Agent
 
 ```text
 帮我安装这个 Skill：
-https://github.com/wusuyee-beep/miniature-scene-skill/tree/main/skills/miniature-world
+https://github.com/wusuyee-beep/suyee-miniature-scene-skill/tree/main/skills/suyee-miniature-world
 ```
 
-也可以下载 [最新 Skill ZIP](https://github.com/wusuyee-beep/miniature-scene-skill/releases/latest)，使用客户端的技能导入入口。请保留整个 `miniature-world` 文件夹，里面的模板、字体和参考文件也是技能的一部分。
+也可以下载 [最新 Skill ZIP](https://github.com/wusuyee-beep/suyee-miniature-scene-skill/releases/latest)，使用客户端的技能导入入口。请保留整个 `suyee-miniature-world` 文件夹，里面的模板、字体和参考文件也是技能的一部分。
 
 | 使用工具 | 安装方式 |
 |---|---|
-| Codex | 让 Agent 根据上面的链接安装；或复制到项目 `.agents/skills/miniature-world/` |
-| Claude Code | 让 Agent 安装；或复制到项目 `.claude/skills/miniature-world/`，用 `/miniature-world` 调用 |
+| Codex | 让 Agent 根据上面的链接安装；或复制到项目 `.agents/skills/suyee-miniature-world/` |
+| Claude Code | 让 Agent 安装；或复制到项目 `.claude/skills/suyee-miniature-world/`，用 `/suyee-miniature-world` 调用 |
 | Claude Chat | 下载 Skill ZIP，在支持自定义技能的账户中通过技能上传入口导入；不要直接套用本机目录安装法 |
 | WorkBuddy | 下载 Skill ZIP，使用当前版本提供的技能导入入口；界面名称以客户端为准 |
 | 其他 Agent | 让它读取整个技能目录中的 `SKILL.md`，按需读取配套资料并执行 |
@@ -36,7 +36,7 @@ https://github.com/wusuyee-beep/miniature-scene-skill/tree/main/skills/miniature
 安装完成后，附上参考图，对 Agent 说：
 
 ```text
-使用suyee的微缩场景skill（miniature-world），按这些参考图制作这栋建筑。
+使用suyee的微缩场景skill（suyee-miniature-world），按这些参考图制作这栋建筑。
 保留建筑的比例、入口方向和主要细节，做成有厚度底座的三维微缩场景。
 加入白天、黄昏、夜晚切换，以及旋转、缩放和复位。
 配上适合这个主体的中英文标题、花体英文和柔雾颗粒背景。
@@ -74,12 +74,12 @@ https://github.com/wusuyee-beep/miniature-scene-skill/tree/main/skills/miniature
 
 ![十四款可选底图](docs/images/backgrounds.jpg)
 
-纸纹、银杏压纹、浅青、暮雾、银白、蓝灰都可作为候选。Agent 会结合主体与时段调整明度、色温和文字对比，不将某张图固定绑定某所学校或某个时段。也可以完全不用底图，自行生成适合场景的底色。模板内置按时段选图、淡入淡出和离线内嵌；配置方法见 [背景适配指南](skills/miniature-world/references/backgrounds.md)。
+纸纹、银杏压纹、浅青、暮雾、银白、蓝灰都可作为候选。Agent 会结合主体与时段调整明度、色温和文字对比，不将某张图固定绑定某所学校或某个时段。也可以完全不用底图，自行生成适合场景的底色。模板内置按时段选图、淡入淡出和离线内嵌；配置方法见 [背景适配指南](skills/suyee-miniature-world/references/backgrounds.md)。
 
 ## 目录
 
 ```text
-skills/miniature-world/
+skills/suyee-miniature-world/
   SKILL.md                技能入口
   agents/openai.yaml      Codex 展示信息
   references/             视觉规范、主体替换与验收

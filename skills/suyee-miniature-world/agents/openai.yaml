@@ -1,4 +1,4 @@
 interface:
   display_name: "suyee的微缩场景skill"
   short_description: "把参考建筑或店铺做成可交互微缩场景，复用三时段灯光、艺术字与柔雾背景"
-  default_prompt: "使用 $miniature-world，根据我的参考图替换主体，保留编辑式排版与三时段灯光，树木隐藏，不添加四季。"
+  default_prompt: "使用 $suyee-miniature-world，根据我的参考图替换主体，保留编辑式排版与三时段灯光，树木隐藏，不添加四季。"
